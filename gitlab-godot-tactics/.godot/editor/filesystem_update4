@@ -1,3 +1,2 @@
-res://PreFabs/Hero.tscn
-res://PreFabs/Monster.tscn
-res://Scenes/BoardCreator.tscn
+res://Scenes/Battle.tscn
+res://Scripts/Controller/CameraController.gd

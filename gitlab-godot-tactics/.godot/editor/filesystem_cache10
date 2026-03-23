@@ -1,5 +1,5 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1774232461
+::res://::1774301264
 Icon.svg::CompressedTexture2D::6096322620373075479::1774230843::1774230843::1::::<><><>0<>0<>48c52b0dd5ab403c6f143b2074683e37<>res://.godot/imported/Icon.svg-209197100d5fe6cba9c168636c60b76c.ctex::
 test.tscn::PackedScene::7012365826599246938::1774230946::0::1::::<><><>0<>0<><>::
 ::res://Addons/::1774231262
@@ -9,8 +9,8 @@ plugin.cfg::TextFile::-1::1774231230::0::1::::<><><>0<>0<><>::
 plugin.gd::GDScript::6977147861636653010::1774231230::0::1::::<>EditorPlugin<><>0<>1<><>::
 ::res://Addons/PreProduction/::1774231262
 ::res://Data/::1774231680
-::res://Data/Levels/::1774231819
-defaultMap.txt::TextFile::-1::1774231818::0::1::::<><><>0<>0<><>::
+::res://Data/Levels/::1774232629
+defaultMap.txt::TextFile::-1::1774232629::0::1::::<><><>0<>0<><>::
 savegame.json::JSON::-1::1774231819::0::1::::<><><>0<>0<><>::
 ::res://Materials/::1774230926
 Ally.tres::StandardMaterial3D::-1::1774230926::0::1::::<><><>0<>0<><>::
@@ -18,24 +18,30 @@ Dirt.tres::StandardMaterial3D::-1::1774230926::0::1::::<><><>0<>0<><>::
 Enemy.tres::StandardMaterial3D::-1::1774230926::0::1::::<><><>0<>0<><>::
 Eyes.tres::StandardMaterial3D::-1::1774230926::0::1::::<><><>0<>0<><>::
 Selection.tres::StandardMaterial3D::-1::1774230926::0::1::::<><><>0<>0<><>::
-::res://PreFabs/::1774232446
-Hero.tscn::PackedScene::4437014046047290113::1774231652::0::1::::<><><>0<>0<><>::res://Materials/Ally.tres<>res://Materials/Eyes.tres
-Monster.tscn::PackedScene::-1::1774231006::0::1::::<><><>0<>0<><>::
+::res://PreFabs/::1774233184
+Hero.tscn::PackedScene::4437014046047290113::1774232571::0::1::::<><><>0<>0<><>::uid://ciba5q72erq1r::::res://Scripts/View Model Component/Unit.gd<>res://Materials/Ally.tres<>res://Materials/Eyes.tres
+Monster.tscn::PackedScene::1432271770485064985::1774233184::0::1::::<><><>0<>0<><>::uid://ciba5q72erq1r::::res://Scripts/View Model Component/Unit.gd<>res://Materials/Enemy.tres<>res://Materials/Eyes.tres
 Tile Selection Indicator.tscn::PackedScene::-1::1774231006::0::1::::<><><>0<>0<><>::
 Tile.tscn::PackedScene::8203851478490451394::1774232446::0::1::::<><><>0<>0<><>::uid://caieofuovinui::::res://Scripts/View Model Component/Tile.gd<>res://Materials/Dirt.tres
-::res://Scenes/::1774232444
-Battle.tscn::PackedScene::4253060029543526427::1774231653::0::1::::<><><>0<>0<><>::uid://ccr0u8ibhkyph::::res://Scripts/PreProduction/BoardCreator.gd
-BoardCreator.tscn::PackedScene::799770225565049076::1774232444::0::1::::<><><>0<>0<><>::uid://ccr0u8ibhkyph::::res://Scripts/PreProduction/BoardCreator.gd
+::res://Scenes/::1774233268
+Battle.tscn::PackedScene::4253060029543526427::1774233268::0::1::::<><><>0<>0<><>::uid://ccr0u8ibhkyph::::res://Scripts/PreProduction/BoardCreator.gd
+BoardCreator.tscn::PackedScene::799770225565049076::1774232699::0::1::::<><><>0<>0<><>::uid://ccr0u8ibhkyph::::res://Scripts/PreProduction/BoardCreator.gd
 ::res://Scripts/::1774231374
-::res://Scripts/Common/::1774231317
-::res://Scripts/Controller/::1774231374
+::res://Scripts/Common/::1774233264
+::res://Scripts/Common/Input/::1774233264
+ButtonRepeater.gd::GDScript::7543186194105334586::1774233264::0::1::::ButtonRepeater<>RefCounted<><>0<>0<><>::
+Repeater.gd::GDScript::8440088308407653400::1774233264::0::1::::Repeater<>RefCounted<><>0<>0<><>::
+::res://Scripts/Controller/::1774233248
+CameraController.gd::GDScript::6341359316447593971::1774233248::0::1::::CameraController<>Node<><>0<>0<><>::
+InputController.gd::GDScript::3947321274790548496::1774233248::0::1::::InputController<>Node<><>0<>0<><>::
 ::res://Scripts/EnumExtensions/::1774231336
 ::res://Scripts/Model/::1774231343
 ::res://Scripts/PreProduction/::1774231506
 BoardCreator.gd::GDScript::4949868862862743749::1774231506::0::1::::BoardCreator<>Node<><>0<>1<><>::
 ::res://Scripts/Test/::1774231356
-::res://Scripts/View Model Component/::1774232203
+::res://Scripts/View Model Component/::1774232516
 Tile.gd::GDScript::4789624552681742900::1774231363::0::1::::Tile<>Node<><>0<>1<><>::
+Unit.gd::GDScript::5336470959101800813::1774232516::0::1::::Unit<>Node3D<><>0<>0<><>::
 ::res://Settings/::1774230703
 ::res://Textures/::1774230926
 Dirt.png::CompressedTexture2D::3552537711353662123::1774230738::1774230926::1::::<><><>0<>0<>601ca65c63775cb0f66a1daee8efe661<>res://.godot/imported/Dirt.png-3ce2dc7ff0231f0a24ef4c4a0522bfde.s3tc.ctex::
