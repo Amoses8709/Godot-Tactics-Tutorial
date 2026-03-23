@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://b1uhjoti8c2j4"]
+
+[ext_resource type="Script" uid="uid://ccr0u8ibhkyph" path="res://Scripts/PreProduction/BoardCreator.gd" id="2_c7doe"]
+
+[node name="Battle" type="Node3D" unique_id=1013593883]
+
+[node name="Battle Controller" type="Node" parent="." unique_id=229985166]
+
+[node name="Input Controller" type="Node" parent="Battle Controller" unique_id=967279445]
+
+[node name="Board" type="Node3D" parent="Battle Controller" unique_id=938206958]
+script = ExtResource("2_c7doe")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Battle Controller" unique_id=2011313767]
+transform = Transform3D(1, 0, 0, 0, 0.864687, 0.502311, 0, -0.502311, 0.864687, 0, 10, 0)
+
+[node name="Camera Controller" type="Node3D" parent="Battle Controller" unique_id=1527801321]
+
+[node name="Heading" type="Node3D" parent="Battle Controller/Camera Controller" unique_id=1329550297]
+transform = Transform3D(0.707107, 0, 0.707107, 0, 1, 0, -0.707107, 0, 0.707107, 0, 0, 0)
+
+[node name="Pitch" type="Node3D" parent="Battle Controller/Camera Controller/Heading" unique_id=764233430]
+transform = Transform3D(1, 0, 0, 0, 0.819152, 0.573576, 0, -0.573576, 0.819152, 0, 0, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Battle Controller/Camera Controller/Heading/Pitch" unique_id=426655918]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 10)
+projection = 1
+size = 10.0

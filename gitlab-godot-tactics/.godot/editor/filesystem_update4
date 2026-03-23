@@ -1,2 +1,3 @@
-res://test.tscn
-res://PreFabs/Tile.tscn
+res://PreFabs/Hero.tscn
+res://PreFabs/Monster.tscn
+res://Scenes/BoardCreator.tscn

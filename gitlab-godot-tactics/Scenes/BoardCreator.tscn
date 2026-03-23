@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://lnodmf7d8ggy"]
+
+[ext_resource type="Script" uid="uid://ccr0u8ibhkyph" path="res://Scripts/PreProduction/BoardCreator.gd" id="1_hippk"]
+
+[node name="BoardCreator" type="Node3D" unique_id=1174950566]
+script = ExtResource("1_hippk")
+pos = Vector2i(10, 10)
