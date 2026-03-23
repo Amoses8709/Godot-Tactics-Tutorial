@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://do5ah87ndpkrq"]
+
+[ext_resource type="Material" path="res://Materials/Dirt.tres" id="1_agvdq"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_b70i0"]
+
+[node name="Tile" type="Node3D" unique_id=994253870]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=950669884]
+material_override = ExtResource("1_agvdq")
+mesh = SubResource("BoxMesh_b70i0")
