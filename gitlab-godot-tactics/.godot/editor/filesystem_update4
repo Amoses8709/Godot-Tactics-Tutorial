@@ -1,2 +1,9 @@
 res://Scenes/Battle.tscn
-res://Scripts/Controller/CameraController.gd
+res://Scripts/Controller/BattleStates/InitBattleState.gd
+res://Materials/Dirt.tres
+res://Materials/Ally.tres
+res://Scripts/Controller/BattleController.gd
+res://Scripts/Controller/BattleStates/MoveSequenceState.gd
+res://Scripts/Controller/BattleStates/MoveTargetState.gd
+res://Scripts/Controller/BattleStates/SelectUnitState.gd
+res://Scripts/View Model Component/Movement/Movement.gd

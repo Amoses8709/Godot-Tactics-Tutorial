@@ -11,6 +11,7 @@ config_version=5
 [application]
 
 config/name="Gitlab-Godot-Tactics"
+run/main_scene="uid://b1uhjoti8c2j4"
 config/features=PackedStringArray("4.6", "GL Compatibility")
 
 [editor_plugins]

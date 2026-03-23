@@ -1,6 +1,6 @@
-[gd_resource type="StandardMaterial3D" format=3 uid="uid://shbh1v3w5etg"]
+[gd_resource type="StandardMaterial3D" format=3 uid="uid://dfpvfukhsd8j"]
 
-[ext_resource type="Texture2D" uid="uid://46ty0tyfg5sl" path="res://Textures/Dirt.png" id="1_khrqh"]
+[ext_resource type="Texture2D" uid="uid://bqu41okdu3lhr" path="res://Textures/Dirt.png" id="1_khrqh"]
 
 [resource]
 resource_local_to_scene = true

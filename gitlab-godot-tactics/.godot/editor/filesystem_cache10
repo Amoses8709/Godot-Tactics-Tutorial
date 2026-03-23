@@ -1,5 +1,5 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1774301264
+::res://::1774302583
 Icon.svg::CompressedTexture2D::6096322620373075479::1774230843::1774230843::1::::<><><>0<>0<>48c52b0dd5ab403c6f143b2074683e37<>res://.godot/imported/Icon.svg-209197100d5fe6cba9c168636c60b76c.ctex::
 test.tscn::PackedScene::7012365826599246938::1774230946::0::1::::<><><>0<>0<><>::
 ::res://Addons/::1774231262
@@ -9,8 +9,8 @@ plugin.cfg::TextFile::-1::1774231230::0::1::::<><><>0<>0<><>::
 plugin.gd::GDScript::6977147861636653010::1774231230::0::1::::<>EditorPlugin<><>0<>1<><>::
 ::res://Addons/PreProduction/::1774231262
 ::res://Data/::1774231680
-::res://Data/Levels/::1774232629
-defaultMap.txt::TextFile::-1::1774232629::0::1::::<><><>0<>0<><>::
+::res://Data/Levels/::1774301740
+defaultMap.txt::TextFile::-1::1774301740::0::1::::<><><>0<>0<><>::
 savegame.json::JSON::-1::1774231819::0::1::::<><><>0<>0<><>::
 ::res://Materials/::1774230926
 Ally.tres::StandardMaterial3D::-1::1774230926::0::1::::<><><>0<>0<><>::
@@ -23,17 +23,25 @@ Hero.tscn::PackedScene::4437014046047290113::1774232571::0::1::::<><><>0<>0<><>:
 Monster.tscn::PackedScene::1432271770485064985::1774233184::0::1::::<><><>0<>0<><>::uid://ciba5q72erq1r::::res://Scripts/View Model Component/Unit.gd<>res://Materials/Enemy.tres<>res://Materials/Eyes.tres
 Tile Selection Indicator.tscn::PackedScene::-1::1774231006::0::1::::<><><>0<>0<><>::
 Tile.tscn::PackedScene::8203851478490451394::1774232446::0::1::::<><><>0<>0<><>::uid://caieofuovinui::::res://Scripts/View Model Component/Tile.gd<>res://Materials/Dirt.tres
-::res://Scenes/::1774233268
-Battle.tscn::PackedScene::4253060029543526427::1774233268::0::1::::<><><>0<>0<><>::uid://ccr0u8ibhkyph::::res://Scripts/PreProduction/BoardCreator.gd
-BoardCreator.tscn::PackedScene::799770225565049076::1774232699::0::1::::<><><>0<>0<><>::uid://ccr0u8ibhkyph::::res://Scripts/PreProduction/BoardCreator.gd
+::res://Scenes/::1774302579
+Battle.tscn::PackedScene::4253060029543526427::1774302579::0::1::::<><><>0<>0<><>::uid://6xlwr4dmciq5::::res://Scripts/Controller/BattleController.gd<>uid://cphbcyxpuh55d::::res://Scripts/Common/State Machine/StateMachine.gd<>uid://bwid2mhlpv3dc::::res://Scripts/Controller/InputController.gd<>uid://ccr0u8ibhkyph::::res://Scripts/PreProduction/BoardCreator.gd<>uid://dmochr25x58ur::::res://Scripts/Controller/BattleStates/InitBattleState.gd<>uid://bm2r5cjpuoquf::::res://Scripts/Controller/BattleStates/MoveTargetState.gd<>uid://cwl2i5illq1hn::::res://Scripts/Controller/CameraController.gd
+BoardCreator.tscn::PackedScene::799770225565049076::1774301746::0::1::::<><><>0<>0<><>::uid://ccr0u8ibhkyph::::res://Scripts/PreProduction/BoardCreator.gd
 ::res://Scripts/::1774231374
-::res://Scripts/Common/::1774233264
+::res://Scripts/Common/::1774301827
 ::res://Scripts/Common/Input/::1774233264
 ButtonRepeater.gd::GDScript::7543186194105334586::1774233264::0::1::::ButtonRepeater<>RefCounted<><>0<>0<><>::
 Repeater.gd::GDScript::8440088308407653400::1774233264::0::1::::Repeater<>RefCounted<><>0<>0<><>::
-::res://Scripts/Controller/::1774233248
-CameraController.gd::GDScript::6341359316447593971::1774233248::0::1::::CameraController<>Node<><>0<>0<><>::
+::res://Scripts/Common/State Machine/::1774301827
+State.gd::GDScript::6800141514602262793::1774301827::0::1::::State<>Node<><>0<>0<><>::
+StateMachine.gd::GDScript::5840190251615156495::1774301827::0::1::::StateMachine<>Node<><>0<>0<><>::
+::res://Scripts/Controller/::1774302241
+BattleController.gd::GDScript::2224042953357428814::1774302125::0::1::::BattleController<>Node<><>0<>0<><>::
+CameraController.gd::GDScript::6341359316447593971::1774301604::0::1::::CameraController<>Node<><>0<>0<><>::
 InputController.gd::GDScript::3947321274790548496::1774233248::0::1::::InputController<>Node<><>0<>0<><>::
+::res://Scripts/Controller/BattleStates/::1774302523
+BattleState.gd::GDScript::2585121608823873734::1774302523::0::1::::BattleState<>State<><>0<>0<><>::
+InitBattleState.gd::GDScript::8030564333837083933::1774302260::0::1::::<>BattleState<><>0<>0<><>::
+MoveTargetState.gd::GDScript::3285510889062047933::1774302266::0::1::::<>BattleState<><>0<>0<><>::
 ::res://Scripts/EnumExtensions/::1774231336
 ::res://Scripts/Model/::1774231343
 ::res://Scripts/PreProduction/::1774231506
