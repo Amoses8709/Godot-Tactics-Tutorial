@@ -1,5 +1,6 @@
 extends BattleState
 @export var moveTargetState: State
+
 func OnMove(e:Vector2i):
 	var rotatedPoint = _owner.cameraController.AdjustedMovement(e)
 	SelectTile(rotatedPoint + _owner.board.pos)

@@ -19,6 +19,7 @@ class_name BattleController
 var units:Array[Unit] = []
 
 @export var heroPrefab: PackedScene
+var currentUnit: Unit
 
 var currentTile:Tile: 
 	get: return board.GetTile(board.pos)
