@@ -1,6 +1,9 @@
-Node
-Panel
+AnimationPlayer
+TextureRect
 Label
+NinePatchRect
+Panel
+Node
 ReferenceRect
 VBoxContainer
 Node2D

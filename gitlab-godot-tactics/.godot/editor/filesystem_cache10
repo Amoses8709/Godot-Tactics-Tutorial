@@ -1,5 +1,5 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1774302583
+::res://::1774407929
 Icon.svg::CompressedTexture2D::6096322620373075479::1774230843::1774230843::1::::<><><>0<>0<>48c52b0dd5ab403c6f143b2074683e37<>res://.godot/imported/Icon.svg-209197100d5fe6cba9c168636c60b76c.ctex::
 test.tscn::PackedScene::7012365826599246938::1774230946::0::1::::<><><>0<>0<><>::
 ::res://Addons/::1774231262
@@ -8,52 +8,78 @@ BoardCreatorInspector.gd::GDScript::1051167783254158341::1774231230::0::1::::<>E
 plugin.cfg::TextFile::-1::1774231230::0::1::::<><><>0<>0<><>::
 plugin.gd::GDScript::6977147861636653010::1774231230::0::1::::<>EditorPlugin<><>0<>1<><>::
 ::res://Addons/PreProduction/::1774231262
-::res://Data/::1774231680
+::res://Data/::1774395797
+::res://Data/Conversations/::1774407301
+IntroScene.tres::Resource/ConversationData::2308570307370958294::1774407301::0::1::::<><><>0<>0<><>::uid://7m5hej3otxlg::::res://Scripts/Model/SpeakerData.gd<>uid://bsv2cw4jr3ure::::res://Textures/UI/EvilAvatar.png<>uid://dagudkn7s3tas::::res://Scripts/Model/ConversationData.gd<>uid://d14m16sv4yb2b::::res://Textures/UI/Avatar.png
+::res://Data/Conversations/Translations/::1774406418
+IntroScene.csv::Translation::1129946865849674189::1774406417::1774406418::1::::<><><>0<>0<>5475028af1e2b82ba496d431f17c576a<>res://Data/Conversations/Translations/IntroScene.en.translation<*>res://Data/Conversations/Translations/IntroScene.ja.translation<*>res://Data/Conversations/Translations/IntroScene.es.translation::
+IntroScene.en.translation::OptimizedTranslation::7905793563841375073::1774406418::0::1::::<><><>0<>0<><>::
+IntroScene.es.translation::OptimizedTranslation::5900205352505346679::1774406418::0::1::::<><><>0<>0<><>::
+IntroScene.ja.translation::OptimizedTranslation::4173030198451052898::1774406418::0::1::::<><><>0<>0<><>::
 ::res://Data/Levels/::1774301740
 defaultMap.txt::TextFile::-1::1774301740::0::1::::<><><>0<>0<><>::
 savegame.json::JSON::-1::1774231819::0::1::::<><><>0<>0<><>::
-::res://Materials/::1774230926
-Ally.tres::StandardMaterial3D::-1::1774230926::0::1::::<><><>0<>0<><>::
-Dirt.tres::StandardMaterial3D::-1::1774230926::0::1::::<><><>0<>0<><>::
+::res://Materials/::1774303215
+Ally.tres::StandardMaterial3D::1815222756536159116::1774303215::0::1::::<><><>0<>0<><>::
+Dirt.tres::StandardMaterial3D::221836970225155511::1774303215::0::1::::<><><>0<>0<><>::uid://bqu41okdu3lhr::::res://Textures/Dirt.png
 Enemy.tres::StandardMaterial3D::-1::1774230926::0::1::::<><><>0<>0<><>::
 Eyes.tres::StandardMaterial3D::-1::1774230926::0::1::::<><><>0<>0<><>::
 Selection.tres::StandardMaterial3D::-1::1774230926::0::1::::<><><>0<>0<><>::
-::res://PreFabs/::1774233184
+::res://PreFabs/::1774398103
 Hero.tscn::PackedScene::4437014046047290113::1774232571::0::1::::<><><>0<>0<><>::uid://ciba5q72erq1r::::res://Scripts/View Model Component/Unit.gd<>res://Materials/Ally.tres<>res://Materials/Eyes.tres
-Monster.tscn::PackedScene::1432271770485064985::1774233184::0::1::::<><><>0<>0<><>::uid://ciba5q72erq1r::::res://Scripts/View Model Component/Unit.gd<>res://Materials/Enemy.tres<>res://Materials/Eyes.tres
+Monster.tscn::PackedScene::1432271770485064985::1774398103::0::1::::<><><>0<>0<><>::uid://ciba5q72erq1r::::res://Scripts/View Model Component/Unit.gd<>res://Materials/Enemy.tres<>res://Materials/Eyes.tres
 Tile Selection Indicator.tscn::PackedScene::-1::1774231006::0::1::::<><><>0<>0<><>::
 Tile.tscn::PackedScene::8203851478490451394::1774232446::0::1::::<><><>0<>0<><>::uid://caieofuovinui::::res://Scripts/View Model Component/Tile.gd<>res://Materials/Dirt.tres
-::res://Scenes/::1774302579
-Battle.tscn::PackedScene::4253060029543526427::1774302579::0::1::::<><><>0<>0<><>::uid://6xlwr4dmciq5::::res://Scripts/Controller/BattleController.gd<>uid://cphbcyxpuh55d::::res://Scripts/Common/State Machine/StateMachine.gd<>uid://bwid2mhlpv3dc::::res://Scripts/Controller/InputController.gd<>uid://ccr0u8ibhkyph::::res://Scripts/PreProduction/BoardCreator.gd<>uid://dmochr25x58ur::::res://Scripts/Controller/BattleStates/InitBattleState.gd<>uid://bm2r5cjpuoquf::::res://Scripts/Controller/BattleStates/MoveTargetState.gd<>uid://cwl2i5illq1hn::::res://Scripts/Controller/CameraController.gd
+::res://Scenes/::1774407536
+AnchorTests.tscn::PackedScene::5773815395079097554::1774399798::0::1::::<><><>0<>0<><>::uid://ccguv35wkgu7w::::res://Scripts/Common/UI/LayoutAnchor.gd<>uid://bnjolfpdowgn8::::res://Scripts/Test/PanelTests2.gd<>uid://ber6ttsun3am4::::res://Scripts/Common/UI/PanelAnchor.gd
+Battle.tscn::PackedScene::4253060029543526427::1774407536::0::1::::<><><>0<>0<><>::uid://6xlwr4dmciq5::::res://Scripts/Controller/BattleController.gd<>uid://cphbcyxpuh55d::::res://Scripts/Common/State Machine/StateMachine.gd<>uid://bwid2mhlpv3dc::::res://Scripts/Controller/InputController.gd<>uid://b4hk8c5bhrmur::::res://PreFabs/Hero.tscn<>uid://ccr0u8ibhkyph::::res://Scripts/PreProduction/BoardCreator.gd<>uid://dmochr25x58ur::::res://Scripts/Controller/BattleStates/InitBattleState.gd<>uid://bm2r5cjpuoquf::::res://Scripts/Controller/BattleStates/MoveTargetState.gd<>uid://cwl2i5illq1hn::::res://Scripts/Controller/CameraController.gd<>uid://df4dcyrjgtp7d::::res://Scripts/Controller/BattleStates/SelectUnitState.gd<>uid://b8k4e8oat58om::::res://Scripts/Controller/BattleStates/MoveSequenceState.gd<>uid://bkhkxnynl8rcd::::res://Scripts/Controller/BattleStates/CutSceneState.gd<>uid://bmpdeaxdvdhtp::::res://Scripts/Controller/ConversationController.gd<>uid://cm8cscjm021mb::::res://Scripts/View Model Component/ConversationPanel.gd<>uid://dx1uyac04ekbm::::res://Textures/UI/ConversationPanel.png<>uid://ber6ttsun3am4::::res://Scripts/Common/UI/PanelAnchor.gd<>uid://d14m16sv4yb2b::::res://Textures/UI/Avatar.png<>uid://cf4ynwkdpsao4::::res://Textures/UI/MoreConversationArrow.png
 BoardCreator.tscn::PackedScene::799770225565049076::1774301746::0::1::::<><><>0<>0<><>::uid://ccr0u8ibhkyph::::res://Scripts/PreProduction/BoardCreator.gd
 ::res://Scripts/::1774231374
-::res://Scripts/Common/::1774301827
+::res://Scripts/Common/::1774318821
 ::res://Scripts/Common/Input/::1774233264
 ButtonRepeater.gd::GDScript::7543186194105334586::1774233264::0::1::::ButtonRepeater<>RefCounted<><>0<>0<><>::
 Repeater.gd::GDScript::8440088308407653400::1774233264::0::1::::Repeater<>RefCounted<><>0<>0<><>::
 ::res://Scripts/Common/State Machine/::1774301827
 State.gd::GDScript::6800141514602262793::1774301827::0::1::::State<>Node<><>0<>0<><>::
 StateMachine.gd::GDScript::5840190251615156495::1774301827::0::1::::StateMachine<>Node<><>0<>0<><>::
-::res://Scripts/Controller/::1774302241
-BattleController.gd::GDScript::2224042953357428814::1774302125::0::1::::BattleController<>Node<><>0<>0<><>::
+::res://Scripts/Common/UI/::1774398103
+LayoutAnchor.gd::GDScript::4926858680725096886::1774398103::0::1::::LayoutAnchor<>Panel<><>0<>0<><>::
+PanelAnchor.gd::GDScript::2704187663601514213::1774321650::0::1::::PanelAnchor<>Resource<><>0<>0<><>::
+::res://Scripts/Controller/::1774405893
+BattleController.gd::GDScript::2224042953357428814::1774400550::0::1::::BattleController<>Node<><>0<>0<><>::
 CameraController.gd::GDScript::6341359316447593971::1774301604::0::1::::CameraController<>Node<><>0<>0<><>::
+ConversationController.gd::GDScript::3259841803509302841::1774405893::0::1::::ConversationController<>Node<><>0<>0<><>::
 InputController.gd::GDScript::3947321274790548496::1774233248::0::1::::InputController<>Node<><>0<>0<><>::
-::res://Scripts/Controller/BattleStates/::1774302523
-BattleState.gd::GDScript::2585121608823873734::1774302523::0::1::::BattleState<>State<><>0<>0<><>::
-InitBattleState.gd::GDScript::8030564333837083933::1774302260::0::1::::<>BattleState<><>0<>0<><>::
-MoveTargetState.gd::GDScript::3285510889062047933::1774302266::0::1::::<>BattleState<><>0<>0<><>::
-::res://Scripts/EnumExtensions/::1774231336
-::res://Scripts/Model/::1774231343
+::res://Scripts/Controller/BattleStates/::1774407444
+BattleState.gd::GDScript::2585121608823873734::1774320825::0::1::::BattleState<>State<><>0<>0<><>::
+CutSceneState.gd::GDScript::3103408728024855395::1774400956::0::1::::<>BattleState<><>0<>0<><>::
+InitBattleState.gd::GDScript::8030564333837083933::1774407444::0::1::::<>BattleState<><>0<>0<><>::
+MoveSequenceState.gd::GDScript::4725065992179039244::1774303977::0::1::::<>BattleState<><>0<>0<><>::
+MoveTargetState.gd::GDScript::3285510889062047933::1774303631::0::1::::<>BattleState<><>0<>0<><>::
+SelectUnitState.gd::GDScript::7570260233943088343::1774320825::0::1::::<>BattleState<><>0<>0<><>::
+::res://Scripts/EnumExtensions/::1774302842
+Directions.gd::GDScript::8963158585067429067::1774302842::0::1::::Directions<>RefCounted<><>0<>0<><>::
+::res://Scripts/Model/::1774395450
+ConversationData.gd::GDScript::7172868561635774750::1774395450::0::1::::ConversationData<>Resource<><>0<>0<><>::
+SpeakerData.gd::GDScript::2272649765094396432::1774395450::0::1::::SpeakerData<>Resource<><>0<>0<><>::
 ::res://Scripts/PreProduction/::1774231506
 BoardCreator.gd::GDScript::4949868862862743749::1774231506::0::1::::BoardCreator<>Node<><>0<>1<><>::
-::res://Scripts/Test/::1774231356
-::res://Scripts/View Model Component/::1774232516
+::res://Scripts/Test/::1774322404
+PanelTests2.gd::GDScript::3318325018350448419::1774322404::0::1::::<>Node<><>0<>0<><>::
+PanelTests.gd::GDScript::2925716478295464527::1774321386::0::1::::<>Node<><>0<>0<><>::
+::res://Scripts/View Model Component/::1774407096
+ConversationPanel.gd::GDScript::5683385654732049577::1774407096::0::1::::ConversationPanel<>LayoutAnchor<><>0<>0<><>::
 Tile.gd::GDScript::4789624552681742900::1774231363::0::1::::Tile<>Node<><>0<>1<><>::
 Unit.gd::GDScript::5336470959101800813::1774232516::0::1::::Unit<>Node3D<><>0<>0<><>::
+::res://Scripts/View Model Component/Movement/::1774304094
+FlyMovement.gd::GDScript::3038060824456477372::1774303098::0::1::::FlyMovement<>Movement<><>0<>0<><>::
+Movement.gd::GDScript::75691158086770700::1774304094::0::1::::Movement<>Node<><>0<>0<><>::
+TeleportMovement.gd::GDScript::8046808222950869328::1774303098::0::1::::TeleportMovement<>Movement<><>0<>0<><>::
+WalkMovement.gd::GDScript::177614328181410190::1774303098::0::1::::WalkMovement<>Movement<><>0<>0<><>::
 ::res://Settings/::1774230703
 ::res://Textures/::1774230926
 Dirt.png::CompressedTexture2D::3552537711353662123::1774230738::1774230926::1::::<><><>0<>0<>601ca65c63775cb0f66a1daee8efe661<>res://.godot/imported/Dirt.png-3ce2dc7ff0231f0a24ef4c4a0522bfde.s3tc.ctex::
-::res://Textures/UI/::1774230765
+::res://Textures/UI/::1774395743
 AbilityMenu.png::CompressedTexture2D::5704988054193900278::1774230765::1774230765::1::::<><><>0<>0<>7efbd54909695afd95f574ad3d3b12fe<>res://.godot/imported/AbilityMenu.png-418c417e8dc00b27a2f8ecbd3d2fa214.ctex::
 ActionNameBacker.png::CompressedTexture2D::9129982891969136130::1774230765::1774230765::1::::<><><>0<>0<>3d79c87388110040b77641b25911c816<>res://.godot/imported/ActionNameBacker.png-71c9c9a27d4a3b17fc47d6b78e429995.ctex::
 AttackArrowBacker.png::CompressedTexture2D::3499156037593672273::1774230765::1774230765::1::::<><><>0<>0<>4c20ddd57845d5bbda4e3e85e97c944c<>res://.godot/imported/AttackArrowBacker.png-d389223a0087abc2fce9235372e8a9d0.ctex::
@@ -61,6 +87,7 @@ AttackArrowFill.png::CompressedTexture2D::3472081012544216204::1774230765::17742
 Avatar.png::CompressedTexture2D::9044815632114780491::1774230765::1774230765::1::::<><><>0<>0<>02b1a04489266e85434c5063be9025b9<>res://.godot/imported/Avatar.png-0ebf9cc79cf6028fc34ad801c7cceb4e.ctex::
 BlueAttackPanel.png::CompressedTexture2D::2338586376151172457::1774230765::1774230765::1::::<><><>0<>0<>f7feed9e83666706ebb0d89083273f06<>res://.godot/imported/BlueAttackPanel.png-9ec2567eef54dd27f470c4e7b56b74ea.ctex::
 ConversationPanel.png::CompressedTexture2D::8828536479533065958::1774230765::1774230765::1::::<><><>0<>0<>954f487c62fc712550f366b56631a00e<>res://.godot/imported/ConversationPanel.png-7caed0fea3b87eb91a245058a5cb8bfe.ctex::
+EvilAvatar.png::CompressedTexture2D::3694815933151235558::1774395709::1774395723::1::::<><><>0<>0<>673f5eb3897822677e3c813efea17528<>res://.godot/imported/EvilAvatar.png-8c1c14c4352f4953111333c356635fa8.ctex::
 MenuBullet.png::CompressedTexture2D::8593061040722428008::1774230765::1774230765::1::::<><><>0<>0<>2bb97d7ff5ae234e9e98a16a55236031<>res://.godot/imported/MenuBullet.png-e90be2cac4105fd0d5bfca7dab4a0752.ctex::
 MenuBulletLocked.png::CompressedTexture2D::7682192312779678268::1774230765::1774230765::1::::<><><>0<>0<>93e7d194d931a91a0d521a7590fd93bc<>res://.godot/imported/MenuBulletLocked.png-af81248ce30e4241bd4180ee42434dba.ctex::
 MenuBulletSelected.png::CompressedTexture2D::1226735026037168988::1774230765::1774230765::1::::<><><>0<>0<>80f97e8737e52333d8394d8ac424001b<>res://.godot/imported/MenuBulletSelected.png-2793823a6cdffa830be00d58859cc109.ctex::

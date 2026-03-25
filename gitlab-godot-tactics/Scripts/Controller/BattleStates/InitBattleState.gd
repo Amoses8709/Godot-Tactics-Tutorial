@@ -1,5 +1,5 @@
 extends BattleState
-@export var selectUnitState: State 
+@export var CutSceneState: State 
 
 func Enter():
 	super()
@@ -20,7 +20,7 @@ func Init():
 	#TranslationServer.set_locale("en")
 	#TranslationServer.set_locale("es")
 	
-	_owner.stateMachine.ChangeState(selectUnitState)
+	_owner.stateMachine.ChangeState(CutSceneState)
 
 func SpawnTestUnits():
 	var components= [WalkMovement, FlyMovement, TeleportMovement]
