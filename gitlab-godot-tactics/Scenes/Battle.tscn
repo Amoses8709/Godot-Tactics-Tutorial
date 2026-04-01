@@ -11,12 +11,21 @@
 [ext_resource type="Script" uid="uid://df4dcyrjgtp7d" path="res://Scripts/Controller/BattleStates/SelectUnitState.gd" id="5_u22qb"]
 [ext_resource type="Script" uid="uid://b8k4e8oat58om" path="res://Scripts/Controller/BattleStates/MoveSequenceState.gd" id="7_qxnh6"]
 [ext_resource type="Script" uid="uid://bkhkxnynl8rcd" path="res://Scripts/Controller/BattleStates/CutSceneState.gd" id="8_l0uqe"]
+[ext_resource type="Script" uid="uid://ddspjbc7ibr20" path="res://Scripts/Controller/BattleStates/ActionSelectionState.gd" id="9_yahm3"]
+[ext_resource type="Script" uid="uid://dbkvsftjoknpw" path="res://Scripts/Controller/BattleStates/CommandSelectionState.gd" id="10_1s3yx"]
 [ext_resource type="Script" uid="uid://bmpdeaxdvdhtp" path="res://Scripts/Controller/ConversationController.gd" id="11_262jj"]
+[ext_resource type="Script" uid="uid://j5hct1wj75v5" path="res://Scripts/Controller/BattleStates/CategorySelectionState.gd" id="11_mugwg"]
+[ext_resource type="Script" uid="uid://cbj7iy72njjxt" path="res://Scripts/Controller/BattleStates/ExploreState.gd" id="12_d13iw"]
 [ext_resource type="Script" uid="uid://cm8cscjm021mb" path="res://Scripts/View Model Component/ConversationPanel.gd" id="13_tiokb"]
 [ext_resource type="Texture2D" uid="uid://dx1uyac04ekbm" path="res://Textures/UI/ConversationPanel.png" id="14_0qgg5"]
 [ext_resource type="Script" uid="uid://ber6ttsun3am4" path="res://Scripts/Common/UI/PanelAnchor.gd" id="14_jr0ro"]
 [ext_resource type="Texture2D" uid="uid://d14m16sv4yb2b" path="res://Textures/UI/Avatar.png" id="15_n5y6x"]
 [ext_resource type="Texture2D" uid="uid://cf4ynwkdpsao4" path="res://Textures/UI/MoreConversationArrow.png" id="16_jr0ro"]
+[ext_resource type="Script" uid="uid://cwp7dush6fkw" path="res://Scripts/Controller/GameObjectPoolController.gd" id="18_6xsll"]
+[ext_resource type="Script" uid="uid://be8wmd78edo0r" path="res://Scripts/Controller/AbilityMenuPanelController.gd" id="19_imcj7"]
+[ext_resource type="Script" uid="uid://b6plsrwshqxa6" path="res://Scripts/View Model Component/AbilityMenuPanel.gd" id="20_7i387"]
+[ext_resource type="Texture2D" uid="uid://cnjsk4vgum6go" path="res://Textures/UI/AbilityMenu.png" id="24_1s3yx"]
+[ext_resource type="PackedScene" uid="uid://bd2jbexprxm6h" path="res://PreFabs/Ability Menu Entry.tscn" id="24_mugwg"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n5y6x"]
 
@@ -156,9 +165,36 @@ _data = {
 &"RESET": SubResource("Animation_nttxn")
 }
 
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_mugwg"]
+content_margin_left = 18.0
+content_margin_top = 13.0
+content_margin_right = 12.0
+content_margin_bottom = 16.0
+texture = ExtResource("24_1s3yx")
+texture_margin_left = 44.0
+texture_margin_top = 42.0
+texture_margin_right = 1.0
+texture_margin_bottom = 32.0
+
+[sub_resource type="Resource" id="Resource_mugwg"]
+script = ExtResource("14_jr0ro")
+anchorName = "Hide"
+myAnchor = 2
+parentAnchor = 3
+offset = Vector2(0, -20)
+metadata/_custom_type_script = "uid://ber6ttsun3am4"
+
+[sub_resource type="Resource" id="Resource_d13iw"]
+script = ExtResource("14_jr0ro")
+anchorName = "Show"
+myAnchor = 3
+parentAnchor = 3
+offset = Vector2(0, -20)
+metadata/_custom_type_script = "uid://ber6ttsun3am4"
+
 [node name="Battle" type="Node3D" unique_id=1013593883]
 
-[node name="Battle Controller" type="Node" parent="." unique_id=229985166 node_paths=PackedStringArray("board", "inputController", "cameraController", "conversationController", "stateMachine", "startState")]
+[node name="Battle Controller" type="Node" parent="." unique_id=229985166 node_paths=PackedStringArray("board", "inputController", "cameraController", "conversationController", "stateMachine", "startState", "abilityMenuPanelController")]
 script = ExtResource("1_p46lj")
 board = NodePath("Board")
 inputController = NodePath("Input Controller")
@@ -166,6 +202,7 @@ cameraController = NodePath("Camera Controller")
 conversationController = NodePath("ConversationController")
 stateMachine = NodePath("State Machine")
 startState = NodePath("State Machine/Init Battle State")
+abilityMenuPanelController = NodePath("Ability Menu Controller")
 heroPrefab = ExtResource("2_6yjxy")
 
 [node name="State Machine" type="Node" parent="Battle Controller" unique_id=1192116368]
@@ -175,21 +212,43 @@ script = ExtResource("1_vr6xi")
 script = ExtResource("3_8teo4")
 CutSceneState = NodePath("../Cut Scene State")
 
-[node name="Move Target State" type="Node" parent="Battle Controller/State Machine" unique_id=123101713 node_paths=PackedStringArray("MoveSequenceState")]
+[node name="Move Target State" type="Node" parent="Battle Controller/State Machine" unique_id=123101713 node_paths=PackedStringArray("MoveSequenceState", "commandSelectionState")]
 script = ExtResource("4_c5ef4")
 MoveSequenceState = NodePath("../Move Sequence State")
+commandSelectionState = NodePath("../Command Selection State")
 
-[node name="Select Unit State" type="Node" parent="Battle Controller/State Machine" unique_id=1029772604 node_paths=PackedStringArray("moveTargetState")]
+[node name="Select Unit State" type="Node" parent="Battle Controller/State Machine" unique_id=1029772604 node_paths=PackedStringArray("commandSelectionState")]
 script = ExtResource("5_u22qb")
-moveTargetState = NodePath("../Move Target State")
+commandSelectionState = NodePath("../Command Selection State")
 
-[node name="Move Sequence State" type="Node" parent="Battle Controller/State Machine" unique_id=1909608491 node_paths=PackedStringArray("SelectUnitState")]
+[node name="Move Sequence State" type="Node" parent="Battle Controller/State Machine" unique_id=1909608491 node_paths=PackedStringArray("commandSelectionState")]
 script = ExtResource("7_qxnh6")
-SelectUnitState = NodePath("../Select Unit State")
+commandSelectionState = NodePath("../Command Selection State")
 
 [node name="Cut Scene State" type="Node" parent="Battle Controller/State Machine" unique_id=1985139055 node_paths=PackedStringArray("selectUnitState")]
 script = ExtResource("8_l0uqe")
 selectUnitState = NodePath("../Select Unit State")
+
+[node name="Action Selection State" type="Node" parent="Battle Controller/State Machine" unique_id=1822790060 node_paths=PackedStringArray("commandSelectionState", "categorySelectionState")]
+script = ExtResource("9_yahm3")
+commandSelectionState = NodePath("../Command Selection State")
+categorySelectionState = NodePath("../Category Selection State")
+
+[node name="Command Selection State" type="Node" parent="Battle Controller/State Machine" unique_id=370235294 node_paths=PackedStringArray("moveTargetState", "categorySelectionState", "selectUnitState", "exploreState")]
+script = ExtResource("10_1s3yx")
+moveTargetState = NodePath("../Move Target State")
+categorySelectionState = NodePath("../Category Selection State")
+selectUnitState = NodePath("../Select Unit State")
+exploreState = NodePath("../Explore State")
+
+[node name="Category Selection State" type="Node" parent="Battle Controller/State Machine" unique_id=760806083 node_paths=PackedStringArray("commandSelectionState", "actionSelectionState")]
+script = ExtResource("11_mugwg")
+commandSelectionState = NodePath("../Command Selection State")
+actionSelectionState = NodePath("../Action Selection State")
+
+[node name="Explore State" type="Node" parent="Battle Controller/State Machine" unique_id=1063284613 node_paths=PackedStringArray("commandSelectionState")]
+script = ExtResource("12_d13iw")
+commandSelectionState = NodePath("../Command Selection State")
 
 [node name="Input Controller" type="Node" parent="Battle Controller" unique_id=967279445]
 script = ExtResource("2_1samx")
@@ -377,3 +436,45 @@ texture = ExtResource("16_jr0ro")
 [node name="LeftAnimation" type="AnimationPlayer" parent="Battle Controller/ConversationController/Left Edge Conversation Panel/Left More Arrow" unique_id=1172713029]
 libraries/ = SubResource("AnimationLibrary_u5lwd")
 autoplay = &"Left Arrow Bounce"
+
+[node name="PoolController" type="Node" parent="Battle Controller" unique_id=911181562]
+unique_name_in_owner = true
+script = ExtResource("18_6xsll")
+
+[node name="Ability Menu Controller" type="Node" parent="Battle Controller" unique_id=1753756152 node_paths=PackedStringArray("titleLabel", "panel", "entryVbox")]
+script = ExtResource("19_imcj7")
+entryPrefab = ExtResource("24_mugwg")
+titleLabel = NodePath("Ability Menu Panel/Panel VBox/Title Margin/Title Text")
+panel = NodePath("Ability Menu Panel")
+entryVbox = NodePath("Ability Menu Panel/Panel VBox/Entry Vbox")
+
+[node name="Ability Menu Panel" type="PanelContainer" parent="Battle Controller/Ability Menu Controller" unique_id=1015000213]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -30.0
+offset_top = -29.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxTexture_mugwg")
+script = ExtResource("20_7i387")
+anchorList = Array[ExtResource("14_jr0ro")]([SubResource("Resource_mugwg"), SubResource("Resource_d13iw")])
+
+[node name="Panel VBox" type="VBoxContainer" parent="Battle Controller/Ability Menu Controller/Ability Menu Panel" unique_id=1250077830]
+layout_mode = 2
+theme_override_constants/separation = 3
+
+[node name="Title Margin" type="MarginContainer" parent="Battle Controller/Ability Menu Controller/Ability Menu Panel/Panel VBox" unique_id=1889156615]
+layout_mode = 2
+theme_override_constants/margin_left = 20
+theme_override_constants/margin_bottom = 11
+
+[node name="Title Text" type="Label" parent="Battle Controller/Ability Menu Controller/Ability Menu Panel/Panel VBox/Title Margin" unique_id=1424042251]
+layout_mode = 2
+text = "Menu Title"
+
+[node name="Entry Vbox" type="VBoxContainer" parent="Battle Controller/Ability Menu Controller/Ability Menu Panel/Panel VBox" unique_id=949232831]
+layout_mode = 2
+theme_override_constants/separation = 5

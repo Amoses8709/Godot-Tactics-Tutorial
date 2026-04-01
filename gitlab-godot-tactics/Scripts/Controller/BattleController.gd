@@ -9,17 +9,16 @@ class_name BattleController
 @export var stateMachine: StateMachine
 @export var startState: State
 
-#@export var abilityMenuPanelController:AbilityMenuPanelController
+@export var abilityMenuPanelController:AbilityMenuPanelController
 #@export var statPanelController:StatPanelController
 
 #@export var turnOrderController:TurnOrderController
 #@export var hitSuccessIndicator:HitSuccessIndicator
 
-#var turn:Turn = Turn.new()
+var turn:Turn = Turn.new()
 var units:Array[Unit] = []
 
 @export var heroPrefab: PackedScene
-var currentUnit: Unit
 
 var currentTile:Tile: 
 	get: return board.GetTile(board.pos)
