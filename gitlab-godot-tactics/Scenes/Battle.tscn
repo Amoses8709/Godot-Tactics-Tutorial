@@ -26,6 +26,7 @@
 [ext_resource type="Script" uid="uid://b6plsrwshqxa6" path="res://Scripts/View Model Component/AbilityMenuPanel.gd" id="20_7i387"]
 [ext_resource type="Texture2D" uid="uid://cnjsk4vgum6go" path="res://Textures/UI/AbilityMenu.png" id="24_1s3yx"]
 [ext_resource type="PackedScene" uid="uid://bd2jbexprxm6h" path="res://PreFabs/Ability Menu Entry.tscn" id="24_mugwg"]
+[ext_resource type="Script" uid="uid://cghmwn2ehbpqe" path="res://Scripts/Test/TestLevelGrowth.gd" id="27_d13iw"]
 
 [sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_n5y6x"]
 
@@ -478,3 +479,6 @@ text = "Menu Title"
 [node name="Entry Vbox" type="VBoxContainer" parent="Battle Controller/Ability Menu Controller/Ability Menu Panel/Panel VBox" unique_id=949232831]
 layout_mode = 2
 theme_override_constants/separation = 5
+
+[node name="Test" type="Node" parent="." unique_id=244863980]
+script = ExtResource("27_d13iw")

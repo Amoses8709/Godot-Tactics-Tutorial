@@ -1,10 +1,10 @@
+Node
 Label
 TextureRect
 HBoxContainer
 PanelContainer
 VBoxContainer
 MarginContainer
-Node
 Panel
 AnimationPlayer
 NinePatchRect
