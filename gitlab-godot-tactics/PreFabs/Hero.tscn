@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://b4hk8c5bhrmur"]
 
 [ext_resource type="Script" uid="uid://ciba5q72erq1r" path="res://Scripts/View Model Component/Unit.gd" id="1_13ufa"]
-[ext_resource type="Material" path="res://Materials/Ally.tres" id="1_1542g"]
+[ext_resource type="Material" uid="uid://04kpomamuax5" path="res://Materials/Ally.tres" id="1_1542g"]
 [ext_resource type="Material" path="res://Materials/Eyes.tres" id="2_bcdkh"]
 
 [sub_resource type="SphereMesh" id="SphereMesh_v77ue"]

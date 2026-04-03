@@ -1,16 +1,10 @@
 res://Scenes/Battle.tscn
-res://Scripts/Exceptions/BaseException.gd
-res://Scripts/Exceptions/Modifiers/Modifier.gd
-res://Scripts/Exceptions/Modifiers/ValueModifier.gd
-res://Scripts/Exceptions/Modifiers/AddValueModifier.gd
-res://Scripts/Exceptions/Modifiers/MultValueModifier.gd
-res://Scripts/Exceptions/Modifiers/ClampValueModifier.gd
-res://Scripts/Exceptions/Modifiers/MultDeltaModifier.gd
-res://Scripts/Exceptions/Modifiers/MaxValueModifier.gd
-res://Scripts/Exceptions/Modifiers/MinValueModifier.gd
-res://Scripts/Exceptions/ValueChangeException.gd
-res://Scripts/EnumExtensions/StatTypes.gd
-res://Scripts/View Model Component/Actor/Stats.gd
-res://Scripts/View Model Component/Actor/Rank.gd
-res://Scripts/Controller/ExperienceManager.gd
-res://Scripts/Test/TestLevelGrowth.gd
+res://Scripts/View Model Component/Features/Feature.gd
+res://Scripts/View Model Component/Features/StatModifierFeature.gd
+res://Scripts/View Model Component/Item/Merchandise.gd
+res://PreFabs/Hero.tscn
+res://Scripts/View Model Component/Item/Consumable.gd
+res://Scripts/EnumExtensions/EquipSlots.gd
+res://Scripts/View Model Component/Item/Equippable.gd
+res://Scripts/View Model Component/Actor/Equipment.gd
+res://Scripts/Test/TestItems.gd

@@ -1,5 +1,5 @@
 63f7b34db8d8cdea90c76aacccf841ec
-::res://::1775091052
+::res://::1775181833
 Icon.svg::CompressedTexture2D::6096322620373075479::1774230843::1774230843::1::::<><><>0<>0<>48c52b0dd5ab403c6f143b2074683e37<>res://.godot/imported/Icon.svg-209197100d5fe6cba9c168636c60b76c.ctex::
 test.tscn::PackedScene::7012365826599246938::1774230946::0::1::::<><><>0<>0<><>::
 ::res://Addons/::1774231262
@@ -31,11 +31,11 @@ Hero.tscn::PackedScene::4437014046047290113::1774232571::0::1::::<><><>0<>0<><>:
 Monster.tscn::PackedScene::1432271770485064985::1774398103::0::1::::<><><>0<>0<><>::uid://ciba5q72erq1r::::res://Scripts/View Model Component/Unit.gd<>res://Materials/Enemy.tres<>res://Materials/Eyes.tres
 Tile Selection Indicator.tscn::PackedScene::-1::1774231006::0::1::::<><><>0<>0<><>::
 Tile.tscn::PackedScene::8203851478490451394::1774232446::0::1::::<><><>0<>0<><>::uid://caieofuovinui::::res://Scripts/View Model Component/Tile.gd<>res://Materials/Dirt.tres
-::res://Scenes/::1775012487
+::res://Scenes/::1775100789
 AnchorTests.tscn::PackedScene::5773815395079097554::1774399798::0::1::::<><><>0<>0<><>::uid://ccguv35wkgu7w::::res://Scripts/Common/UI/LayoutAnchor.gd<>uid://bnjolfpdowgn8::::res://Scripts/Test/PanelTests2.gd<>uid://ber6ttsun3am4::::res://Scripts/Common/UI/PanelAnchor.gd
-Battle.tscn::PackedScene::4253060029543526427::1775012487::0::1::::<><><>0<>0<><>::uid://6xlwr4dmciq5::::res://Scripts/Controller/BattleController.gd<>uid://cphbcyxpuh55d::::res://Scripts/Common/State Machine/StateMachine.gd<>uid://bwid2mhlpv3dc::::res://Scripts/Controller/InputController.gd<>uid://b4hk8c5bhrmur::::res://PreFabs/Hero.tscn<>uid://ccr0u8ibhkyph::::res://Scripts/PreProduction/BoardCreator.gd<>uid://dmochr25x58ur::::res://Scripts/Controller/BattleStates/InitBattleState.gd<>uid://bm2r5cjpuoquf::::res://Scripts/Controller/BattleStates/MoveTargetState.gd<>uid://cwl2i5illq1hn::::res://Scripts/Controller/CameraController.gd<>uid://df4dcyrjgtp7d::::res://Scripts/Controller/BattleStates/SelectUnitState.gd<>uid://b8k4e8oat58om::::res://Scripts/Controller/BattleStates/MoveSequenceState.gd<>uid://bkhkxnynl8rcd::::res://Scripts/Controller/BattleStates/CutSceneState.gd<>uid://ddspjbc7ibr20::::res://Scripts/Controller/BattleStates/ActionSelectionState.gd<>uid://dbkvsftjoknpw::::res://Scripts/Controller/BattleStates/CommandSelectionState.gd<>uid://bmpdeaxdvdhtp::::res://Scripts/Controller/ConversationController.gd<>uid://j5hct1wj75v5::::res://Scripts/Controller/BattleStates/CategorySelectionState.gd<>uid://cbj7iy72njjxt::::res://Scripts/Controller/BattleStates/ExploreState.gd<>uid://cm8cscjm021mb::::res://Scripts/View Model Component/ConversationPanel.gd<>uid://dx1uyac04ekbm::::res://Textures/UI/ConversationPanel.png<>uid://ber6ttsun3am4::::res://Scripts/Common/UI/PanelAnchor.gd<>uid://d14m16sv4yb2b::::res://Textures/UI/Avatar.png<>uid://cf4ynwkdpsao4::::res://Textures/UI/MoreConversationArrow.png<>uid://cwp7dush6fkw::::res://Scripts/Controller/GameObjectPoolController.gd<>uid://be8wmd78edo0r::::res://Scripts/Controller/AbilityMenuPanelController.gd<>uid://b6plsrwshqxa6::::res://Scripts/View Model Component/AbilityMenuPanel.gd<>uid://cnjsk4vgum6go::::res://Textures/UI/AbilityMenu.png<>uid://bd2jbexprxm6h::::res://PreFabs/Ability Menu Entry.tscn
+Battle.tscn::PackedScene::4253060029543526427::1775100789::0::1::::<><><>0<>0<><>::uid://6xlwr4dmciq5::::res://Scripts/Controller/BattleController.gd<>uid://cphbcyxpuh55d::::res://Scripts/Common/State Machine/StateMachine.gd<>uid://bwid2mhlpv3dc::::res://Scripts/Controller/InputController.gd<>uid://b4hk8c5bhrmur::::res://PreFabs/Hero.tscn<>uid://ccr0u8ibhkyph::::res://Scripts/PreProduction/BoardCreator.gd<>uid://dmochr25x58ur::::res://Scripts/Controller/BattleStates/InitBattleState.gd<>uid://bm2r5cjpuoquf::::res://Scripts/Controller/BattleStates/MoveTargetState.gd<>uid://cwl2i5illq1hn::::res://Scripts/Controller/CameraController.gd<>uid://df4dcyrjgtp7d::::res://Scripts/Controller/BattleStates/SelectUnitState.gd<>uid://b8k4e8oat58om::::res://Scripts/Controller/BattleStates/MoveSequenceState.gd<>uid://bkhkxnynl8rcd::::res://Scripts/Controller/BattleStates/CutSceneState.gd<>uid://ddspjbc7ibr20::::res://Scripts/Controller/BattleStates/ActionSelectionState.gd<>uid://dbkvsftjoknpw::::res://Scripts/Controller/BattleStates/CommandSelectionState.gd<>uid://bmpdeaxdvdhtp::::res://Scripts/Controller/ConversationController.gd<>uid://j5hct1wj75v5::::res://Scripts/Controller/BattleStates/CategorySelectionState.gd<>uid://cbj7iy72njjxt::::res://Scripts/Controller/BattleStates/ExploreState.gd<>uid://cm8cscjm021mb::::res://Scripts/View Model Component/ConversationPanel.gd<>uid://dx1uyac04ekbm::::res://Textures/UI/ConversationPanel.png<>uid://ber6ttsun3am4::::res://Scripts/Common/UI/PanelAnchor.gd<>uid://d14m16sv4yb2b::::res://Textures/UI/Avatar.png<>uid://cf4ynwkdpsao4::::res://Textures/UI/MoreConversationArrow.png<>uid://cwp7dush6fkw::::res://Scripts/Controller/GameObjectPoolController.gd<>uid://be8wmd78edo0r::::res://Scripts/Controller/AbilityMenuPanelController.gd<>uid://b6plsrwshqxa6::::res://Scripts/View Model Component/AbilityMenuPanel.gd<>uid://cnjsk4vgum6go::::res://Textures/UI/AbilityMenu.png<>uid://bd2jbexprxm6h::::res://PreFabs/Ability Menu Entry.tscn<>uid://cghmwn2ehbpqe::::res://Scripts/Test/TestLevelGrowth.gd
 BoardCreator.tscn::PackedScene::799770225565049076::1774301746::0::1::::<><><>0<>0<><>::uid://ccr0u8ibhkyph::::res://Scripts/PreProduction/BoardCreator.gd
-::res://Scripts/::1774231374
+::res://Scripts/::1775091978
 ::res://Scripts/Common/::1774318821
 ::res://Scripts/Common/Input/::1774233264
 ButtonRepeater.gd::GDScript::7543186194105334586::1774233264::0::1::::ButtonRepeater<>RefCounted<><>0<>0<><>::
@@ -46,11 +46,12 @@ StateMachine.gd::GDScript::5840190251615156495::1774301827::0::1::::StateMachine
 ::res://Scripts/Common/UI/::1774834929
 LayoutAnchor.gd::GDScript::4926858680725096886::1774834929::0::1::::LayoutAnchor<>Node<><>0<>0<><>::
 PanelAnchor.gd::GDScript::2704187663601514213::1774321650::0::1::::PanelAnchor<>Resource<><>0<>0<><>::
-::res://Scripts/Controller/::1775012200
+::res://Scripts/Controller/::1775099736
 AbilityMenuPanelController.gd::GDScript::2736657936005565203::1775012200::0::1::::AbilityMenuPanelController<>Node<><>0<>0<><>::
 BattleController.gd::GDScript::2224042953357428814::1775003695::0::1::::BattleController<>Node<><>0<>0<><>::
 CameraController.gd::GDScript::6341359316447593971::1774301604::0::1::::CameraController<>Node<><>0<>0<><>::
 ConversationController.gd::GDScript::3259841803509302841::1774405893::0::1::::ConversationController<>Node<><>0<>0<><>::
+ExperienceManager.gd::GDScript::7152021743532044026::1775099736::0::1::::ExperienceManager<>Node<><>0<>0<><>::
 GameObjectPoolController.gd::GDScript::186762087456388774::1774836999::0::1::::<>Node<><>0<>0<><>::
 InputController.gd::GDScript::3947321274790548496::1774233248::0::1::::InputController<>Node<><>0<>0<><>::
 ::res://Scripts/Controller/BattleStates/::1775012448
@@ -65,8 +66,21 @@ InitBattleState.gd::GDScript::8030564333837083933::1775003963::0::1::::<>BattleS
 MoveSequenceState.gd::GDScript::4725065992179039244::1775009290::0::1::::<>BattleState<><>0<>0<><>::
 MoveTargetState.gd::GDScript::3285510889062047933::1775009219::0::1::::<>BattleState<><>0<>0<><>::
 SelectUnitState.gd::GDScript::7570260233943088343::1775004069::0::1::::<>BattleState<><>0<>0<><>::
-::res://Scripts/EnumExtensions/::1774302842
+::res://Scripts/EnumExtensions/::1775093619
 Directions.gd::GDScript::8963158585067429067::1774302842::0::1::::Directions<>RefCounted<><>0<>0<><>::
+StatTypes.gd::GDScript::6338582053721874976::1775093619::0::1::::StatTypes<>RefCounted<><>0<>0<><>::
+::res://Scripts/Exceptions/::1775093533
+BaseException.gd::GDScript::6300628447817205130::1775092385::0::1::::BaseException<>Node<><>0<>0<><>::
+ValueChangeException.gd::GDScript::266715836122998868::1775093533::0::1::::ValueChangeException<>BaseException<><>0<>0<><>::
+::res://Scripts/Exceptions/Modifiers/::1775100011
+AddValueModifier.gd::GDScript::6865813171898553610::1775100011::0::1::::AddValueModifier<>ValueModifier<><>0<>0<><>::
+ClampValueModifier.gd::GDScript::4715718473214162570::1775092998::0::1::::ClampValueModifier<>ValueModifier<><>0<>0<><>::
+MaxValueModifier.gd::GDScript::7637646042652581918::1775093069::0::1::::MaxValueModifier<>ValueModifier<><>0<>0<><>::
+MinValueModifier.gd::GDScript::2134473485521339913::1775093069::0::1::::MinValueModifier<>ValueModifier<><>0<>0<><>::
+Modifier.gd::GDScript::6435207731233143046::1775092385::0::1::::Modifier<>Node<><>0<>0<><>::
+MultDeltaModifier.gd::GDScript::6886081031244638274::1775092998::0::1::::MultDeltaModifier<>ValueModifier<><>0<>0<><>::
+MultValueModifier.gd::GDScript::7435589412270792417::1775092817::0::1::::MultValueModifier<>ValueModifier<><>0<>0<><>::
+ValueModifier.gd::GDScript::3839996228523683260::1775092817::0::1::::ValueModifier<>Modifier<><>0<>0<><>::
 ::res://Scripts/Model/::1775003199
 ConversationData.gd::GDScript::7172868561635774750::1774395450::0::1::::ConversationData<>Resource<><>0<>0<><>::
 PoolData.gd::GDScript::740169611904595399::1774834929::0::1::::PoolData<>Node<><>0<>0<><>::
@@ -74,16 +88,20 @@ SpeakerData.gd::GDScript::2272649765094396432::1774395450::0::1::::SpeakerData<>
 Turn.gd::GDScript::3080286138605403384::1775003199::0::1::::Turn<>Node<><>0<>0<><>::
 ::res://Scripts/PreProduction/::1774231506
 BoardCreator.gd::GDScript::4949868862862743749::1774231506::0::1::::BoardCreator<>Node<><>0<>1<><>::
-::res://Scripts/Test/::1774322404
+::res://Scripts/Test/::1775099867
 PanelTests2.gd::GDScript::3318325018350448419::1774322404::0::1::::<>Node<><>0<>0<><>::
 PanelTests.gd::GDScript::2925716478295464527::1774321386::0::1::::<>Node<><>0<>0<><>::
-::res://Scripts/View Model Component/::1775002848
+TestLevelGrowth.gd::GDScript::5209193689576344472::1775099867::0::1::::<>Node<><>0<>0<><>::
+::res://Scripts/View Model Component/::1775093663
 AbilityMenuEntry.gd::GDScript::2986267570911534278::1774838750::0::1::::AbilityMenuEntry<>Node<><>0<>0<><>::
 AbilityMenuPanel.gd::GDScript::4593941461704217899::1775002848::0::1::::AbilityMenuPanel<>LayoutAnchor<><>0<>0<><>::
 ConversationPanel.gd::GDScript::5683385654732049577::1774407096::0::1::::ConversationPanel<>LayoutAnchor<><>0<>0<><>::
 Poolable.gd::GDScript::403099308641772405::1774834937::0::1::::Poolable<>Node<><>0<>0<><>::
 Tile.gd::GDScript::4789624552681742900::1774231363::0::1::::Tile<>Node<><>0<>1<><>::
 Unit.gd::GDScript::5336470959101800813::1774232516::0::1::::Unit<>Node3D<><>0<>0<><>::
+::res://Scripts/View Model Component/Actor/::1775100716
+Rank.gd::GDScript::3573112006311218926::1775100379::0::1::::Rank<>Node<><>0<>0<><>::
+Stats.gd::GDScript::790245052337092004::1775100716::0::1::::Stats<>Node<><>0<>0<><>::
 ::res://Scripts/View Model Component/Movement/::1774304094
 FlyMovement.gd::GDScript::3038060824456477372::1774303098::0::1::::FlyMovement<>Movement<><>0<>0<><>::
 Movement.gd::GDScript::75691158086770700::1774304094::0::1::::Movement<>Node<><>0<>0<><>::
